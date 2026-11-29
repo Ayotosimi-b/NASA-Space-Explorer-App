@@ -2,7 +2,7 @@
 
 An interactive web application that fetches and displays space imagery using NASA’s Astronomy Picture of the Day (APOD) API.
 
-🔗 Live Demo: (https://ayotosimi-b.github.io/NASA-Space-Explorer-App/)
+🔗 Live Demo: https://ayotosimi-b.github.io/NASA-Space-Explorer-App/
 
 ---
 
